@@ -1,0 +1,2 @@
+model,accuracy,precision,recall,f1,roc_auc
+MLP,0.76,0.792,0.221,0.345,0.753
