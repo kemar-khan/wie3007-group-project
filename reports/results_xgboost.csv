@@ -1,0 +1,6 @@
+model,accuracy,precision,recall,f1,roc_auc
+XGBoost (default),0.693,0.448,0.302,0.361,0.713
+XGBoost (tuned),0.727,0.548,0.267,0.359,0.765
+"XGBoost (tuned, threshold 0.31)",0.7,0.483,0.651,0.554,0.765
+XGBoost (tuned) + LLM features,0.747,0.6,0.349,0.441,0.775
+"XGBoost (tuned, threshold 0.28) + LLM features",0.707,0.493,0.767,0.6,0.775
